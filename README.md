@@ -49,7 +49,7 @@ This repo is the **FanDuel Predicts** entry point. The execution core, risk laye
 | **Order execution** | < 100ms end-to-end |
 | **Event processing** | < 1ms per event |
 | **Safety** | Circuit breaker · depth guard · dry-run · trade floor |
-| **Venues** | Polymarket · Kalshi · Limitless live — 20+ on roadmap |
+| **Venues** | 7 live today · 20+ venues |
 
 Adding a venue means writing **one adapter** — not rebuilding a bot.
 
