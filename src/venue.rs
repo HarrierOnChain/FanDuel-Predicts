@@ -9,7 +9,7 @@ pub const NAME: &str = "FanDuel Predicts";
 /// Venue category.
 pub const VENUE_TYPE: &str = "Sports";
 
-/// Strategies this venue runs on the shared engine.
+/// Strategies mapped to this venue on the shared engine.
 pub const STRATEGIES: &[&str] = &[
     "Sports Execution",
 ];
