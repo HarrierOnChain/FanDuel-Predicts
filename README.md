@@ -17,7 +17,7 @@ These are the strategies mapped to FanDuel Predicts. They run here once its adap
 
 | Strategy |
 |----------|
-| 🏆 **Sports Execution** — click, filled, done — FAK |
+| 🏆 **Sports Execution** — type it, filled, done, from the terminal |
 
 > Want a strategy not listed here on FanDuel Predicts? Adapter coverage is demand-driven — [ask](https://t.me/tarpboi).
 
