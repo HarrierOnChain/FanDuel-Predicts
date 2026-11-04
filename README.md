@@ -7,7 +7,7 @@
 
 > **FanDuel Predicts trading bot** — Sports. Part of the [Prediction Market Toolkits](https://github.com/tarpboi/Prediction-Markets-Trading-Bot-Toolkits) suite: one execution core, one risk layer, every venue.
 
-**FanDuel Predicts** is mapped to the shared engine, but its adapter isn't wired yet. This repo holds venue metadata; the trading code lives in the main toolkit, which executes on Polymarket today.
+**FanDuel Predicts** is mapped to the shared engine, but its adapter isn't wired yet. This repo holds venue metadata; the trading code lives in the main toolkit, which has adapters for Predict.fun and Polymarket today.
 
 ---
 
@@ -25,7 +25,7 @@ These are the strategies mapped to FanDuel Predicts. They run here once its adap
 
 ## Quickstart
 
-The trading code lives in the main toolkit. Clone it, add your keys, and start in dry-run. It runs against Polymarket today.
+The trading code lives in the main toolkit. Clone it, add your keys, and start in dry-run. Its adapters today are Predict.fun and Polymarket.
 
 ```bash
 git clone https://github.com/tarpboi/Prediction-Markets-Trading-Bot-Toolkits.git
